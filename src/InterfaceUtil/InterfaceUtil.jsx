@@ -3,40 +3,44 @@ import { useState } from "react";
 
 function InterfaceUtil() {
   return(
+    <div id="interface-util-container">
+    <div id="interface-util"> 
+      <nav className='Nav'>
+        <ul className='Nav-list'>
+          <li>Account </li>
+          <li> Notification </li>
+        </ul>
+      </nav>
+    </div>
     <div id="nav-bar">
       <input id="nav-toggle" type="checkbox" />
       <div id="nav-header">
-        <a id="nav-title" href="https://codepen.io" target="_blank">
-          C<i className="fab fa-codepen"></i>DEPEN
-        </a>
+        <p id="nav-title">
+          Mon espace
+        </p>
         <label htmlFor="nav-toggle">
           <span id="nav-toggle-burger"></span>
         </label>
         <hr />
       </div>
       <div id="nav-content">
-        <div className="nav-button"><i className="fas fa-palette"></i><span>Dashboard</span></div>
-        <div className="nav-button"><i className="fas fa-images"></i><span>Demande Brevet</span></div>
-        <div className="nav-button"><i className="fas fa-thumbtack"></i><span>Mes brevets</span></div>
-        <hr />
-        <div className="nav-button"><i className="fas fa-heart"></i><span>Following</span></div>
-        <div className="nav-button"><i className="fas fa-chart-line"></i><span>Trending</span></div>
-        <div className="nav-button"><i className="fas fa-fire"></i><span>Challenges</span></div>
-        <div className="nav-button"><i className="fas fa-magic"></i><span>Spark</span></div>
-        <hr />
-        <div className="nav-button"><i className="fas fa-gem"></i><span>Codepen Pro</span></div>
-        <div id="nav-content-highlight"></div>
+        <div className="nav-button"><span>Dashboard</span></div>
+        <div className="nav-button"><span>Demande Brevet</span></div>
+        <div className="nav-button"><span>Mes brevets</span></div>
+        <div className="nav-button"><span>Recours</span></div>
+        <div className="nav-button"><span>Documents</span></div>
+      
       </div>
       <input id="nav-footer-toggle" type="checkbox" />
-      <div id="nav-footer">
+       <div id="nav-footer">{/*
         <div id="nav-footer-heading">
           <div id="nav-footer-avatar">
             <img src="https://gravatar.com/avatar/4474ca42d303761c2901fa819c4f2547" alt="avatar" />
           </div>
           <div id="nav-footer-titlebox">
-            <a id="nav-footer-title" href="https://codepen.io/uahnbu/pens/public" target="_blank">
+            <p id="nav-footer-title" >
               uahnbu
-            </a>
+            </p>
             <span id="nav-footer-subtitle">Admin</span>
           </div>
           <label htmlFor="nav-footer-toggle">
@@ -45,8 +49,10 @@ function InterfaceUtil() {
         </div>
         <div id="nav-footer-content">
           Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
-        </div>
+        </div> */}
       </div>
+    </div> 
+
     </div>
   );
 }
